@@ -107,6 +107,23 @@ http://127.0.0.1:5000
 
 ---
 
+## Vercel Deployment
+
+This project includes `vercel.json` for direct Flask deployment.
+
+1. Push code to GitHub.
+2. Import repository in Vercel.
+3. Framework preset: `Other`.
+4. Deploy (Vercel will use `app.py` with `@vercel/python`).
+
+For local Vercel preview:
+```bash
+npm i -g vercel
+vercel
+```
+
+---
+
 ## Input and Output
 
 Input:
